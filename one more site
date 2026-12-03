@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Армен Геворгян — ведущий мероприятий · Москва</title>
+<meta name="description" content="Армен Геворгян — ведущий свадеб, корпоративов, дней рождения и клубных вечеринок в Москве и области.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🎤%3C/text%3E%3C/svg%3E">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--black:#080808;--black-soft:#111111;--paper:#e8e1d4;--muted:#a7a097;--red:#d52b25;--gold:#e8c07a;--line:rgba(232,225,212,.34);--max:1280px}
+html{background:var(--black);scroll-behavior:smooth}
+body{background:var(--black);color:var(--paper);font-family:Arial,Helvetica,sans-serif;line-height:1.55;overflow-x:hidden;position:relative}
+a{color:var(--paper);text-decoration:none}
+img,video{display:block;max-width:100%}
+h1,h2,h3{font-family:"Aidas",Impact,"Arial Narrow",sans-serif;font-weight:800;letter-spacing:.025em;text-transform:uppercase;text-shadow:4px 4px 0 rgba(213,43,37,.18)}
+.container{max-width:var(--max);margin:0 auto;padding:0 clamp(20px,5vw,72px);position:relative;z-index:2}
+section{border-top:1px solid var(--line);padding:clamp(72px,9vw,140px) 0;position:relative}
+.navbar{position:fixed;top:0;left:0;right:0;background:rgba(8,8,8,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:1000}
+.navbar .container{display:flex;justify-content:space-between;align-items:center;padding:1rem clamp(20px,5vw,72px)}
+.logo{font-family:"Aidas",Impact,sans-serif;font-weight:800;font-size:1.3rem;letter-spacing:.05em;color:var(--paper)}
+.logo span{color:var(--red)}
+.nav-menu{display:flex;list-style:none;gap:2rem}
+.nav-menu a{font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;transition:color .2s}
+.nav-menu a:hover{color:var(--red)}
+.menu-toggle{display:none;background:none;border:none;cursor:pointer;flex-direction:column;gap:5px;padding:5px}
+.menu-toggle span{width:26px;height:2px;background:var(--paper);transition:all .3s}
+.hero{min-height:100vh;min-height:100svh;position:relative;display:flex;align-items:center;border-bottom:2px solid var(--paper);overflow:hidden;isolation:isolate;padding:0}
+.hero-bg{position:absolute;inset:0;z-index:0;overflow:hidden}
+.hero-video,.hero-bg img{width:100%;height:100%;object-fit:cover;filter:grayscale(.72) contrast(1.42) brightness(.52);transform:scale(1.04);animation:heroZoom 18s ease-in-out infinite alternate}
+@keyframes heroZoom{from{transform:scale(1.04)}to{transform:scale(1.12)}}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(8,8,8,.98),rgba(8,8,8,.42) 58%,rgba(8,8,8,.06));z-index:1}
+.hero-content{position:relative;z-index:2;width:100%;padding:clamp(50px,8vw,120px) 0}
+.hero-text{max-width:1050px}
+.eyebrow{display:inline-block;color:var(--red);border:1px solid var(--red);padding:7px 11px;font-family:monospace;font-size:11px;letter-spacing:.16em;margin-bottom:24px;text-transform:uppercase}
+.hero-text h1{font-size:clamp(4.2rem,12vw,12rem);line-height:.82;margin-left:-.06em;margin-bottom:30px}
+.hero-text h1 em{color:var(--red);font-family:Georgia,serif;text-transform:none;font-weight:400;font-style:italic}
+.subtitle{max-width:620px;font-size:clamp(1.05rem,2vw,1.45rem);border-left:4px solid var(--red);padding-left:16px;margin-bottom:24px;color:var(--paper)}
+.lead{max-width:560px;color:var(--muted);margin-bottom:40px;font-size:1.05rem}
+.hero-buttons{display:flex;gap:1rem;flex-wrap:wrap}
+.scroll-indicator{position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);color:var(--muted);font-size:.8rem;letter-spacing:.1em;z-index:2;text-align:center}
+.scroll-arrow{width:20px;height:20px;border-right:2px solid var(--red);border-bottom:2px solid var(--red);transform:rotate(45deg);margin:10px auto 0;animation:bounce 2s infinite}
+@keyframes bounce{0%,20%,50%,80%,100%{transform:rotate(45deg) translateY(0)}40%{transform:rotate(45deg) translateY(-10px)}60%{transform:rotate(45deg) translateY(-5px)}}
+.btn,button{font-family:"Aidas",Impact,sans-serif;font-weight:800;letter-spacing:.08em;text-transform:uppercase;border-radius:0;background:var(--red);color:#fff;border:2px solid var(--red);box-shadow:6px 6px 0 #000;padding:1rem 2.2rem;font-size:.95rem;cursor:pointer;transition:transform .16s,box-shadow .16s,background .16s;position:relative;overflow:hidden;display:inline-block}
+.btn:hover,button:hover{background:var(--paper);color:var(--black);transform:translate(4px,4px);box-shadow:2px 2px 0 var(--red)}
+.btn-secondary{background:transparent;color:var(--paper);border-color:var(--paper)}
+.btn-secondary:hover{background:var(--paper);color:var(--black)}
+.btn-full{width:100%}
+.section-label{display:inline-block;color:var(--red);font-family:monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:16px;padding:6px 10px;border:1px solid var(--red)}
+.section-title{font-size:clamp(2.5rem,6vw,4.5rem);margin-bottom:3rem}
+.about-grid{display:grid;grid-template-columns:1fr 1.5fr;gap:4rem;align-items:start}
+.about-image{position:sticky;top:100px}
+.about-image .img-frame{aspect-ratio:3/4;background:var(--black-soft);border:1px solid var(--line);box-shadow:8px 8px 0 rgba(213,43,37,.3);overflow:hidden;position:relative}
+.about-image .img-frame img{width:100%;height:100%;object-fit:cover;filter:grayscale(.35) contrast(1.1)}
+.about-text h3{font-size:2rem;color:var(--paper);margin-bottom:1.5rem}
+.about-text h3 em{color:var(--red);font-family:Georgia,serif;text-transform:none;font-style:italic;font-weight:400}
+.about-text p{margin-bottom:1.2rem;font-size:1.05rem;line-height:1.8;color:var(--muted)}
+.about-text strong{color:var(--red);font-weight:800}
+.achievements{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;margin:40px 0 0;border:1px solid var(--line);background:var(--line)}
+.achievement{min-height:130px;display:flex;flex-direction:column;justify-content:space-between;padding:20px;background:var(--black-soft)}
+.achievement strong{color:var(--red);font-family:"Aidas",Impact;font-size:clamp(2.5rem,5vw,4.8rem);line-height:.8;letter-spacing:.02em}
+.achievement span{max-width:150px;color:var(--paper);font-family:monospace;font-size:11px;line-height:1.35;text-transform:uppercase}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem}
+.service-card{background:var(--black-soft);border:1px solid var(--line);padding:2.5rem 2rem;box-shadow:8px 8px 0 rgba(213,43,37,.3);position:relative;transition:transform .2s,box-shadow .2s}
+.service-card:hover{transform:translate(-4px,-4px);box-shadow:12px 12px 0 rgba(213,43,37,.4)}
+.service-number{position:absolute;top:1rem;right:1.5rem;font-family:"Aidas",Impact;font-size:3rem;font-weight:800;color:rgba(213,43,37,.25);line-height:1}
+.service-card h3{font-size:1.6rem;margin-bottom:1rem;color:var(--paper)}
+.service-card p{color:var(--muted);line-height:1.7;margin-bottom:1.5rem}
+.service-link{color:var(--red);font-family:monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;background:none;border:none;padding:0;box-shadow:none;cursor:pointer}
+.service-link:hover{background:transparent;color:var(--paper);transform:none;box-shadow:none}
+.showreel-wrap{width:min(100%,920px);margin:0 auto;padding:14px;background:var(--black-soft);border:1px solid var(--line);box-shadow:10px 10px 0 rgba(213,43,37,.26)}
+.showreel-label{display:flex;justify-content:space-between;margin-bottom:10px;color:var(--red);font:11px/1.2 monospace;letter-spacing:.14em;text-transform:uppercase}
+.showreel-video{display:block;width:100%;aspect-ratio:16/9;background:#080808;object-fit:contain;border:1px solid var(--line);filter:grayscale(.15) contrast(1.08)}
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem}
+.gallery-card{aspect-ratio:4/3;background:var(--black-soft);border:1px solid var(--line);box-shadow:8px 8px 0 rgba(213,43,37,.3);overflow:hidden;cursor:pointer;position:relative;transition:transform .25s,box-shadow .25s;display:block}
+.gallery-card:hover{transform:translate(-3px,-3px);box-shadow:12px 12px 0 rgba(213,43,37,.4)}
+.gallery-card img{width:100%;height:100%;object-fit:cover;filter:grayscale(.45) contrast(1.15);transition:filter .4s,transform .6s}
+.gallery-card:hover img{filter:grayscale(0) contrast(1.15);transform:scale(1.05)}
+.gallery-actions{margin-top:3rem;text-align:center}
+.album-extra{display:none;margin-top:1.5rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.album-extra.open{display:grid}
+.booking-card{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;background:var(--black-soft);border:1px solid var(--line);padding:4rem;box-shadow:8px 8px 0 rgba(213,43,37,.3)}
+.booking-visual{height:300px;background:linear-gradient(135deg,#d52b25 0%,#080808 100%);border:1px solid var(--line);position:relative;overflow:hidden}
+.booking-visual::before{content:"★";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:12rem;color:rgba(232,225,212,.06);font-family:"Aidas",Impact}
+.contacts-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.5rem;margin-bottom:3rem}
+.contact-card{display:flex;align-items:center;gap:1.5rem;padding:2rem;background:var(--black-soft);border:1px solid var(--line);box-shadow:6px 6px 0 rgba(213,43,37,.3);transition:transform .2s,box-shadow .2s}
+.contact-card:hover{transform:translate(-4px,-4px);box-shadow:10px 10px 0 rgba(213,43,37,.4)}
+.contact-icon{font-size:2rem}
+.contact-info h3{font-size:1.2rem;margin-bottom:.3rem;color:var(--paper)}
+.contact-info p{color:var(--muted);font-size:.9rem;margin-bottom:.5rem}
+.contact-action{color:var(--red);font-family:monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+.footer{background:var(--black-soft);border-top:2px solid var(--red);padding:3rem 0}
+.footer-content{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2rem;align-items:center}
+.footer-brand h3{font-size:1.3rem;margin-bottom:.3rem}
+.footer-brand p{color:var(--muted);font-size:.9rem}
+.footer-links{display:flex;flex-wrap:wrap;gap:1.5rem;justify-content:center}
+.footer-links a{font-size:.9rem}
+.footer-links a:hover{color:var(--red)}
+.footer-copy{text-align:right;color:var(--muted);font-size:.85rem}
+.modal{position:fixed;inset:0;z-index:2000;display:none;align-items:center;justify-content:center;padding:2rem}
+.modal.active{display:flex}
+.modal-overlay{position:absolute;inset:0;background:rgba(8,8,8,.95);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.modal-content{position:relative;background:var(--black-soft);border:1px solid var(--line);max-width:600px;width:100%;max-height:90vh;overflow-y:auto;padding:3rem;box-shadow:10px 10px 0 rgba(213,43,37,.4)}
+.modal-close{position:absolute;top:1rem;right:1rem;background:none;border:none;color:var(--paper);font-size:2rem;cursor:pointer;width:40px;height:40px;display:flex;align-items:center;justify-content:center;box-shadow:none;padding:0}
+.modal-close:hover{color:var(--red);background:transparent;transform:none;box-shadow:none}
+.modal-header{text-align:center;margin-bottom:2rem}
+.modal-header h2{font-size:2rem;margin-bottom:.5rem}
+.modal-header p{color:var(--muted)}
+.calendar-section{padding:1.5rem;background:var(--black);border:1px solid var(--line);margin-bottom:2rem}
+.calendar-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:1.5rem}
+.calendar-nav{background:none;border:1px solid var(--red);color:var(--red);width:40px;height:40px;cursor:pointer;font-size:1.2rem;box-shadow:none;padding:0}
+.calendar-nav:hover{background:var(--red);color:#fff;transform:none;box-shadow:none}
+.calendar-month-year{font-family:"Aidas",Impact;font-size:1.3rem;color:var(--paper);letter-spacing:.05em;margin:0}
+.calendar-weekdays{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-bottom:4px}
+.calendar-weekdays span{text-align:center;font-size:.75rem;color:var(--muted);font-weight:600;text-transform:uppercase;font-family:monospace}
+.calendar-days{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.calendar-day{aspect-ratio:1;display:flex;align-items:center;justify-content:center;background:var(--black-soft);border:1px solid var(--line);color:var(--paper);cursor:pointer;font-size:.9rem;font-family:monospace;transition:all .2s}
+.calendar-day:hover:not(.disabled){background:var(--red);border-color:var(--red)}
+.calendar-day.selected{background:var(--red);color:#fff;border-color:var(--red);font-weight:700}
+.calendar-day.disabled{opacity:.3;cursor:not-allowed}
+.calendar-day.today{border-color:var(--red);border-width:2px}
+.calendar-selected{margin-top:1rem;padding-top:1rem;border-top:1px solid var(--line);text-align:center;color:var(--muted);font-family:monospace;font-size:.9rem}
+.selected-date{color:var(--red);font-weight:700}
+.booking-form{display:flex;flex-direction:column;gap:1.2rem}
+.form-group{display:flex;flex-direction:column;gap:.4rem}
+.form-group label{font-family:monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.form-group input,.form-group textarea{padding:.9rem;background:var(--black);border:1px solid var(--line);color:var(--paper);font-family:Arial,sans-serif;font-size:1rem}
+.form-group input:focus,.form-group textarea:focus{outline:none;border-color:var(--red)}
+.form-note{text-align:center;font-size:.8rem;color:var(--muted);margin-top:.5rem;font-family:monospace}
+.audio-player{position:fixed;bottom:2rem;right:2rem;z-index:1000}
+.audio-toggle{display:flex;align-items:center;gap:.5rem;padding:.7rem 1rem;background:var(--black-soft);border:1px solid var(--red);color:var(--red);cursor:pointer;font-family:monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;box-shadow:4px 4px 0 rgba(213,43,37,.3)}
+.audio-toggle:hover{background:var(--red);color:#fff;transform:translate(2px,2px);box-shadow:2px 2px 0 var(--red)}
+.audio-toggle.playing{background:var(--red);color:#fff}
+.zoom-controls{position:fixed;bottom:6rem;right:2rem;z-index:1000;display:flex;flex-direction:column;gap:4px}
+.zoom-controls button{width:40px;height:40px;background:var(--black-soft);border:1px solid var(--line);color:var(--paper);font-family:monospace;font-size:1rem;cursor:pointer;box-shadow:2px 2px 0 rgba(213,43,37,.3);transition:all .2s;padding:0}
+.zoom-controls button:hover{background:var(--red);border-color:var(--red);transform:translate(2px,2px);box-shadow:none}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s}
+.reveal.in{opacity:1;transform:translateY(0)}
+.ripple{position:absolute;border-radius:50%;background:rgba(255,255,255,.4);transform:scale(0);animation:rippleAnim .65s ease-out;pointer-events:none}
+@keyframes rippleAnim{to{transform:scale(4);opacity:0}}
+#goldCursor{position:fixed;width:8px;height:8px;background:var(--red);border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);transition:width .2s,height .2s,opacity .2s;box-shadow:0 0 12px rgba(213,43,37,.8)}
+#goldCursor.big{width:32px;height:32px;opacity:.4}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--red);outline-offset:4px}
+@media (max-width:968px){
+  .menu-toggle{display:flex}
+  .nav-menu{position:fixed;right:-100%;top:64px;flex-direction:column;background:var(--black-soft);width:100%;padding:2rem;transition:right .3s;border-top:1px solid var(--line);gap:1.5rem}
+  .nav-menu.active{right:0}
+  .about-grid{grid-template-columns:1fr}
+  .about-image{position:static}
+  .achievements{grid-template-columns:repeat(2,1fr)}
+  .booking-card{grid-template-columns:1fr;padding:2rem}
+  .booking-visual{display:none}
+  .footer-content{text-align:center}
+  .footer-copy{text-align:center}
+}
+@media (max-width:700px){
+  .hero-text h1{font-size:clamp(3.6rem,19vw,7rem)}
+  .subtitle{font-size:1rem}
+  section{padding:72px 0}
+  .service-card,.contact-card{box-shadow:4px 4px 0 rgba(213,43,37,.3)}
+  .showreel-wrap{margin-bottom:38px;padding:9px;box-shadow:5px 5px 0 rgba(213,43,37,.26)}
+  .modal-content{padding:2rem 1.5rem}
+  .audio-player{bottom:1rem;right:1rem}
+  .zoom-controls{bottom:5rem;right:1rem}
+}
+@media (hover:none){#goldCursor{display:none}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}
+  #goldCursor{display:none}
+}
+</style>
+</head>
+<body>
+
+<nav class="navbar" role="navigation" aria-label="Главная навигация">
+  <div class="container">
+    <div class="logo">АРМЕН <span>ГЕВОРГЯН</span></div>
+    <button class="menu-toggle" aria-label="Меню" aria-expanded="false" type="button"><span></span><span></span><span></span></button>
+    <ul class="nav-menu">
+      <li><a href="#home">Главная</a></li>
+      <li><a href="#about">Обо мне</a></li>
+      <li><a href="#services">Услуги</a></li>
+      <li><a href="#showreel">Видео</a></li>
+      <li><a href="#gallery">Галерея</a></li>
+      <li><a href="#contacts">Контакты</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section id="home" class="hero">
+  <div class="hero-bg"><video class="hero-video" autoplay muted loop playsinline poster="photos/photo86.jpg"><source src="photos/video1.mp4" type="video/mp4"></video><div class="hero-overlay"></div></div>
+  <div class="hero-content">
+    <div class="container">
+      <div class="hero-text">
+        <span class="eyebrow">Ведущий мероприятий · Москва и область</span>
+        <h1>АРМЕН<br><em>Геворгян</em></h1>
+        <p class="subtitle">Здравствуйте. Меня зовут Армен — ведущий мероприятий в Москве. Если вы планируете праздник, помогу сделать его тёплым и без лишней суеты.</p>
+        <p class="lead">Свадьбы, корпоративы, дни рождения, клубные вечеринки — на каждый выход у меня свой образ и своя программа.</p>
+        <div class="hero-buttons">
+          <button class="btn" data-modal="booking" type="button">Обсудить мероприятие</button>
+          <a href="#showreel" class="btn btn-secondary">Смотреть видео</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-indicator"><span>Листайте вниз</span><div class="scroll-arrow"></div></div>
+</section>
+
+<section id="about">
+  <div class="container">
+    <span class="section-label reveal">Знакомство</span>
+    <h2 class="section-title reveal">Обо мне</h2>
+    <div class="about-grid">
+      <div class="about-image reveal">
+        <div class="img-frame"><img src="photos/photo3.jpg" alt="Армен Геворгян"></div>
+      </div>
+      <div class="about-text reveal">
+        <h3>Немного <em>обо мне</em></h3>
+        <p>Я вырос в Москве, учился в музыкальной школе, играл на гармошке. Позже получил образование искусствоведа. <strong>Семь лет работал в общепите</strong> — от бара до своей маленькой лахмаджунной. Это научило меня чувствовать людей и не теряться в любой ситуации.</p>
+        <p>Дальше были клубы, джем-сейшены, частные заказы, свадьбы и корпоративы. На каждый выход у меня свой образ и своя программа. Мне важно не просто провести вечер, а чтобы гостям было хорошо.</p>
+        <p>Я читаю зал и меняю темп на ходу. Если вижу, что люди устали — сделаю паузу. Если готовы веселиться — добавлю энергии.</p>
+        <div class="achievements">
+          <div class="achievement"><strong>7+</strong><span>лет в индустрии</span></div>
+          <div class="achievement"><strong>50+</strong><span>мероприятий</span></div>
+          <div class="achievement"><strong>4</strong><span>формата событий</span></div>
+          <div class="achievement"><strong>100%</strong><span>индивидуально</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="container">
+    <span class="section-label reveal">Что я провожу</span>
+    <h2 class="section-title reveal">За что я берусь</h2>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-number">01</div>
+        <h3>Свадьбы</h3>
+        <p>Проведу церемонию и весь вечер. Без неловких конкурсов — только то, что вам понравится.</p>
+        <button class="service-link" data-modal="booking" type="button">Обсудить →</button>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-number">02</div>
+        <h3>Корпоративы</h3>
+        <p>Сделаю так, чтобы было весело, но в рамках. Без пошлых шуток и неловких пауз.</p>
+        <button class="service-link" data-modal="booking" type="button">Заказать →</button>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-number">03</div>
+        <h3>Дни рождения и юбилеи</h3>
+        <p>Соберу вечер вокруг вас и ваших гостей. Получится тепло и по-домашнему.</p>
+        <button class="service-link" data-modal="booking" type="button">Организовать →</button>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-number">04</div>
+        <h3>Клубы и вечеринки</h3>
+        <p>Разогрею зал в клубе или удержу внимание на частной вечеринке. Опыт есть.</p>
+        <button class="service-link" data-modal="booking" type="button">Забронировать →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="showreel">
+  <div class="container">
+    <span class="section-label reveal">Живое выступление</span>
+    <h2 class="section-title reveal">Видео</h2>
+    <div class="showreel-wrap reveal">
+      <div class="showreel-label"><span>▶ SHOWREEL</span><span>МОСКВА / 2026</span></div>
+      <video class="showreel-video" controls playsinline preload="metadata" poster="photos/photo86.jpg">
+        <source src="photos/video1.mp4" type="video/mp4">
+        <p>Ваш браузер не поддерживает видео.</p>
+      </video>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="container">
+    <span class="section-label reveal">Фотоальбом</span>
+    <h2 class="section-title reveal">Фото с мероприятий</h2>
+    <div class="gallery-grid"><a href="photos/photo9.jpg" target="_blank" rel="noopener" class="gallery-card reveal"><img src="photos/photo9.jpg" alt="" loading="lazy"></a><a href="photos/photo12.jpg" target="_blank" rel="noopener" class="gallery-card reveal"><img src="photos/photo12.jpg" alt="" loading="lazy"></a><a href="photos/photo18.jpg" target="_blank" rel="noopener" class="gallery-card reveal"><img src="photos/photo18.jpg" alt="" loading="lazy"></a><a href="photos/photo19.jpg" target="_blank" rel="noopener" class="gallery-card reveal"><img src="photos/photo19.jpg" alt="" loading="lazy"></a><a href="photos/photo23.jpg" target="_blank" rel="noopener" class="gallery-card reveal"><img src="photos/photo23.jpg" alt="" loading="lazy"></a><a href="photos/photo26.jpg" target="_blank" rel="noopener" class="gallery-card reveal"><img src="photos/photo26.jpg" alt="" loading="lazy"></a></div>
+    <div class="gallery-actions"><button class="btn" id="albumToggle" type="button">Показать все фото (24)</button></div><div class="album-extra" id="albumExtra"><a href="photos/photo43.jpg" target="_blank" rel="noopener" class="gallery-card"><img src="photos/photo43.jpg" alt="" loading="lazy"></a><a href="photos/photo45.jpg" target="_blank" rel="noopener" class="gallery-card"><img src="photos/photo45.jpg" alt="" loading="lazy"></a><a href="photos/photo83.jpg" target="_blank" rel="noopener" class="gallery-card"><img src="photos/photo83.jpg" alt="" loading="lazy"></a><a href="photos/photo84.jpg" target="_blank" rel="noopener" class="gallery-card"><img src="photos/photo84.jpg" alt="" loading="lazy"></a><a href="photos/photo85.jpg" target="_blank" rel="noopener" class="gallery-card"><img src="photos/photo85.jpg" alt="" loading="lazy"></a><a href="photos/photo87.jpg" target="_blank" rel="noopener" class="gallery-card"><img src="photos/photo87.jpg" alt="" loading="lazy"></a><a href="photos/photo88.jpg" target="_blank" rel="noopener" class="gallery-card"><img src="photos/photo88.jpg" alt="" loading="lazy"></a><a href="photos/photo89.jpg" target="_blank" rel="noopener" class="gallery-card"><img src="photos/photo89.jpg" alt="" loading="lazy"></a><a href="photos/photo90.jpg" target="_blank" rel="noopener" class="gallery-card"><img src="photos/photo90.jpg" alt="" loading="lazy"></a><a href="photos/photo91.jpg" target="_blank" rel="noopener" class="gallery-card"><img src="photos/photo91.jpg" alt="" loading="lazy"></a><a href="photos/photo92.jpg" target="_blank" rel="noopener" class="gallery-card"><img src="photos/photo92.jpg" alt="" loading="lazy"></a><a href="photos/photo93.jpg" target="_blank" rel="noopener" class="gallery-card"><img src="photos/photo93.jpg" alt="" loading="lazy"></a><a href="photos/photo94.jpg" target="_blank" rel="noopener" class="gallery-card"><img src="photos/photo94.jpg" alt="" loading="lazy"></a><a href="photos/photo95.jpg" target="_blank" rel="noopener" class="gallery-card"><img src="photos/photo95.jpg" alt="" loading="lazy"></a><a href="photos/photo96.jpg" target="_blank" rel="noopener" class="gallery-card"><img src="photos/photo96.jpg" alt="" loading="lazy"></a><a href="photos/photo97.jpg" target="_blank" rel="noopener" class="gallery-card"><img src="photos/photo97.jpg" alt="" loading="lazy"></a><a href="photos/photo98.jpg" target="_blank" rel="noopener" class="gallery-card"><img src="photos/photo98.jpg" alt="" loading="lazy"></a><a href="photos/photo99.jpg" target="_blank" rel="noopener" class="gallery-card"><img src="photos/photo99.jpg" alt="" loading="lazy"></a><a href="photos/photo100.jpg" target="_blank" rel="noopener" class="gallery-card"><img src="photos/photo100.jpg" alt="" loading="lazy"></a><a href="photos/photo101.jpg" target="_blank" rel="noopener" class="gallery-card"><img src="photos/photo101.jpg" alt="" loading="lazy"></a><a href="photos/photo102.jpg" target="_blank" rel="noopener" class="gallery-card"><img src="photos/photo102.jpg" alt="" loading="lazy"></a><a href="photos/photo103.jpg" target="_blank" rel="noopener" class="gallery-card"><img src="photos/photo103.jpg" alt="" loading="lazy"></a><a href="photos/photo104.jpg" target="_blank" rel="noopener" class="gallery-card"><img src="photos/photo104.jpg" alt="" loading="lazy"></a><a href="photos/photo105.jpg" target="_blank" rel="noopener" class="gallery-card"><img src="photos/photo105.jpg" alt="" loading="lazy"></a></div>
+  </div>
+</section>
+
+<section id="booking">
+  <div class="container">
+    <div class="booking-card reveal">
+      <div>
+        <span class="section-label">Запись</span>
+        <h2 class="section-title" style="margin-bottom:1rem">Забронировать дату</h2>
+        <p style="color:var(--muted);margin-bottom:2rem;font-size:1.05rem">Отметьте день — и я свяжусь с вами</p>
+        <button class="btn" data-modal="booking" type="button">Открыть календарь</button>
+      </div>
+      <div class="booking-visual"></div>
+    </div>
+  </div>
+</section>
+
+<section id="contacts">
+  <div class="container">
+    <span class="section-label reveal">Связаться</span>
+    <h2 class="section-title reveal">Контакты</h2>
+    <p class="reveal" style="color:var(--muted);max-width:600px;margin-bottom:3rem;font-size:1.05rem">Напишите, если планируете праздник. Обсудим детали и формат.</p>
+    <div class="contacts-grid">
+      <a href="https://t.me/ARRABIGGA_show" target="_blank" rel="noopener" class="contact-card reveal">
+        <div class="contact-icon">✈️</div>
+        <div class="contact-info"><h3>Telegram</h3><p>@ARRABIGGA_show</p><span class="contact-action">Написать →</span></div>
+      </a>
+      <a href="https://wa.me/79851054829?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%BC%D0%B5%D1%80%D0%BE%D0%BF%D1%80%D0%B8%D1%8F%D1%82%D0%B8%D0%B5" target="_blank" rel="noopener" class="contact-card reveal">
+        <div class="contact-icon">💬</div>
+        <div class="contact-info"><h3>WhatsApp</h3><p>+7 985 105-48-29</p><span class="contact-action">Написать →</span></div>
+      </a>
+      <a href="https://instagram.com/ARRABIGGA" target="_blank" rel="noopener" class="contact-card reveal">
+        <div class="contact-icon">📸</div>
+        <div class="contact-info"><h3>Instagram</h3><p>@ARRABIGGA</p><span class="contact-action">Подписаться →</span></div>
+      </a>
+      <a href="tel:+79851054829" class="contact-card reveal">
+        <div class="contact-icon">📞</div>
+        <div class="contact-info"><h3>Телефон</h3><p>+7 985 105-48-29</p><span class="contact-action">Позвонить →</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-brand"><h3>Армен Геворгян</h3><p>Ведущий мероприятий · Москва и область</p></div>
+      <div class="footer-links">
+        <a href="https://t.me/ARRABIGGA_show" target="_blank" rel="noopener">Telegram</a>
+        <a href="https://wa.me/79851054829" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://instagram.com/ARRABIGGA" target="_blank" rel="noopener">Instagram</a>
+        <a href="tel:+79851054829">+7 985 105-48-29</a>
+      </div>
+      <div class="footer-copy"><p>© <span id="year"></span> Армен Геворгян</p></div>
+    </div>
+  </div>
+</footer>
+
+<div id="booking-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="modal-overlay"></div>
+  <div class="modal-content">
+    <button class="modal-close" aria-label="Закрыть" type="button">✕</button>
+    <div class="modal-header"><h2 id="modal-title">Запись на мероприятие</h2><p>Отметьте день — и я свяжусь с вами</p></div>
+    <div class="calendar-section">
+      <div class="calendar-header">
+        <button class="calendar-nav calendar-prev" aria-label="Предыдущий месяц" type="button">←</button>
+        <h3 class="calendar-month-year"></h3>
+        <button class="calendar-nav calendar-next" aria-label="Следующий месяц" type="button">→</button>
+      </div>
+      <div class="calendar-weekdays"><span>Пн</span><span>Вт</span><span>Ср</span><span>Чт</span><span>Пт</span><span>Сб</span><span>Вс</span></div>
+      <div class="calendar-days"></div>
+      <div class="calendar-selected"><span>Выбрано: </span><span class="selected-date">Не выбрано</span></div>
+    </div>
+    <form class="booking-form" id="booking-form">
+      <div class="form-group"><label for="name">Имя *</label><input type="text" id="name" name="name" required placeholder="Ваше имя"></div>
+      <div class="form-group"><label for="phone">Телефон *</label><input type="tel" id="phone" name="phone" required placeholder="+7 (___) ___-__-__"></div>
+      <div class="form-group"><label for="email">Email</label><input type="email" id="email" name="email" placeholder="your@email.com"></div>
+      <div class="form-group"><label for="comment">Комментарий</label><textarea id="comment" name="comment" rows="3" placeholder="Расскажите о мероприятии"></textarea></div>
+      <button type="submit" class="btn btn-full">Записаться</button>
+      <p class="form-note">Откроется WhatsApp с готовым сообщением</p>
+    </form>
+  </div>
+</div>
+
+<div class="audio-player" id="audio-player">
+  <button class="audio-toggle" aria-label="Включить музыку" type="button"><span>♫</span><span>МУЗЫКА</span></button>
+  <audio id="bg-audio" loop preload="metadata"><source src="Adele_-_Hometown_Glory_48117407.mp3" type="audio/mpeg"></audio>
+</div>
+
+<div class="zoom-controls">
+  <button id="zoomIn" aria-label="Увеличить" type="button">+</button>
+  <button id="zoomOut" aria-label="Уменьшить" type="button">−</button>
+  <button id="zoomReset" aria-label="Сбросить" type="button">1:1</button>
+</div>
+
+<div id="goldCursor" aria-hidden="true"></div>
+
+<script>
+(function(){
+  'use strict';
+  document.getElementById('year').textContent = new Date().getFullYear();
+  if (!('IntersectionObserver' in window)) {
+    window.IntersectionObserver = function(cb){ this.observe=function(el){try{cb([{isIntersecting:true,target:el}]);}catch(e){}}; this.unobserve=function(){}; this.disconnect=function(){}; };
+  }
+  var menuToggle = document.querySelector('.menu-toggle');
+  var navMenu = document.querySelector('.nav-menu');
+  if (menuToggle && navMenu) {
+    menuToggle.addEventListener('click', function(){
+      var open = navMenu.classList.toggle('active');
+      menuToggle.setAttribute('aria-expanded', String(open));
+    });
+    navMenu.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        navMenu.classList.remove('active');
+        menuToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+  }
+  document.querySelectorAll('a[href^="#"]').forEach(function(link){
+    var id = link.getAttribute('href');
+    if (!id || id === '#') return;
+    var t = document.querySelector(id);
+    if (t) link.addEventListener('click', function(e){ e.preventDefault(); t.scrollIntoView({behavior:'smooth',block:'start'}); history.replaceState(null,'',id); });
+  });
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {threshold:.12});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  var albumToggle = document.getElementById('albumToggle');
+  var albumExtra = document.getElementById('albumExtra');
+  if (albumToggle && albumExtra) {
+    albumToggle.addEventListener('click', function(){
+      var open = albumExtra.classList.toggle('open');
+      albumToggle.textContent = open ? 'Свернуть фото' : 'Показать все фото (' + albumExtra.querySelectorAll('.gallery-card').length + ')';
+    });
+  }
+  document.querySelectorAll('[data-modal]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var m = document.getElementById(btn.getAttribute('data-modal') + '-modal');
+      if (m) { m.classList.add('active'); document.body.style.overflow = 'hidden'; }
+    });
+  });
+  document.querySelectorAll('.modal').forEach(function(m){
+    var close = m.querySelector('.modal-close');
+    var ov = m.querySelector('.modal-overlay');
+    if (close) close.addEventListener('click', function(){ m.classList.remove('active'); document.body.style.overflow=''; });
+    if (ov) ov.addEventListener('click', function(){ m.classList.remove('active'); document.body.style.overflow=''; });
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape') document.querySelectorAll('.modal.active').forEach(function(m){ m.classList.remove('active'); document.body.style.overflow=''; });
+  });
+  var calendarDays = document.querySelector('.calendar-days');
+  var calendarMonthYear = document.querySelector('.calendar-month-year');
+  var selectedDateSpan = document.querySelector('.selected-date');
+  var prevBtn = document.querySelector('.calendar-prev');
+  var nextBtn = document.querySelector('.calendar-next');
+  var currentDate = new Date();
+  var selectedDate = null;
+  var today = new Date(); today.setHours(0,0,0,0);
+  var monthNames = ['Январь','Февраль','Март','Апрель','Май','Июнь','Июль','Август','Сентябрь','Октябрь','Ноябрь','Декабрь'];
+  function renderCalendar() {
+    if (!calendarDays) return;
+    var year = currentDate.getFullYear(), month = currentDate.getMonth();
+    calendarMonthYear.textContent = monthNames[month] + ' ' + year;
+    var firstDay = new Date(year, month, 1);
+    var lastDay = new Date(year, month+1, 0);
+    var daysInMonth = lastDay.getDate();
+    var startDay = firstDay.getDay(); if (startDay === 0) startDay = 7; startDay--;
+    calendarDays.innerHTML = '';
+    for (var i = 0; i < startDay; i++) {
+      var empty = document.createElement('div'); empty.className = 'calendar-day disabled'; calendarDays.appendChild(empty);
+    }
+    for (var day = 1; day <= daysInMonth; day++) {
+      (function(dayNum){
+        var dayEl = document.createElement('div'); dayEl.className = 'calendar-day'; dayEl.textContent = dayNum;
+        var date = new Date(year, month, dayNum); date.setHours(0,0,0,0);
+        if (date < today) dayEl.classList.add('disabled');
+        else {
+          if (date.getTime() === today.getTime()) dayEl.classList.add('today');
+          if (selectedDate && date.getTime() === selectedDate.getTime()) dayEl.classList.add('selected');
+          dayEl.addEventListener('click', function(){ selectedDate = date; renderCalendar(); updateSelectedDate(); });
+        }
+        calendarDays.appendChild(dayEl);
+      })(day);
+    }
+  }
+  function updateSelectedDate() {
+    if (!selectedDateSpan) return;
+    if (selectedDate) selectedDateSpan.textContent = selectedDate.getDate() + ' ' + monthNames[selectedDate.getMonth()] + ' ' + selectedDate.getFullYear();
+    else selectedDateSpan.textContent = 'Не выбрано';
+  }
+  if (prevBtn) prevBtn.addEventListener('click', function(){ currentDate.setMonth(currentDate.getMonth()-1); renderCalendar(); });
+  if (nextBtn) nextBtn.addEventListener('click', function(){ currentDate.setMonth(currentDate.getMonth()+1); renderCalendar(); });
+  renderCalendar();
+  var bookingForm = document.getElementById('booking-form');
+  if (bookingForm) {
+    bookingForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var name = document.getElementById('name').value.trim();
+      var phone = document.getElementById('phone').value.trim();
+      var email = document.getElementById('email').value.trim();
+      var comment = document.getElementById('comment').value.trim();
+      if (!name || !phone) { alert('Заполните имя и телефон'); return; }
+      if (!/^[\+\d\s\-\(\)]{10,}$/.test(phone)) { alert('Некорректный телефон'); return; }
+      if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { alert('Некорректный email'); return; }
+      var msg = 'Здравствуйте! Хочу записаться на мероприятие.\n\nИмя: ' + name + '\nТелефон: ' + phone;
+      if (email) msg += '\nEmail: ' + email;
+      if (selectedDate) msg += '\nДата: ' + selectedDate.getDate() + ' ' + monthNames[selectedDate.getMonth()] + ' ' + selectedDate.getFullYear();
+      if (comment) msg += '\n\nКомментарий: ' + comment;
+      window.open('https://wa.me/79851054829?text=' + encodeURIComponent(msg), '_blank');
+      bookingForm.reset(); selectedDate = null; renderCalendar(); updateSelectedDate();
+      var bm = document.getElementById('booking-modal');
+      if (bm) { bm.classList.remove('active'); document.body.style.overflow=''; }
+    });
+  }
+  document.addEventListener('click', function(ev){
+    var t = ev.target;
+    while (t && t.tagName !== 'BUTTON' && !(t.classList && t.classList.contains('btn'))) t = t.parentElement;
+    if (!t) return;
+    var r = t.getBoundingClientRect();
+    var s = Math.max(r.width, r.height);
+    var d = document.createElement('span');
+    d.className = 'ripple';
+    d.style.width = d.style.height = s + 'px';
+    d.style.left = (ev.clientX - r.left - s/2) + 'px';
+    d.style.top = (ev.clientY - r.top - s/2) + 'px';
+    t.appendChild(d);
+    setTimeout(function(){ d.remove(); }, 650);
+  });
+  var cursor = document.getElementById('goldCursor');
+  if (cursor && !window.matchMedia('(prefers-reduced-motion: reduce)').matches && !window.matchMedia('(hover: none)').matches) {
+    document.addEventListener('mousemove', function(e){ cursor.style.left = e.clientX + 'px'; cursor.style.top = e.clientY + 'px'; });
+    document.addEventListener('mouseover', function(e){ cursor.className = (e.target.closest && e.target.closest('a,button')) ? 'big' : ''; });
+  } else if (cursor) { cursor.style.display = 'none'; }
+  var audioToggle = document.querySelector('.audio-toggle');
+  var bgAudio = document.getElementById('bg-audio');
+  if (audioToggle && bgAudio) {
+    audioToggle.addEventListener('click', function(){
+      if (bgAudio.paused) {
+        bgAudio.volume = 0.3;
+        bgAudio.play().then(function(){ audioToggle.classList.add('playing'); }).catch(function(){});
+      } else { bgAudio.pause(); audioToggle.classList.remove('playing'); }
+    });
+  }
+  var zoomScale = 1;
+  function applyZoom(){ document.body.style.zoom = zoomScale; }
+  var zin = document.getElementById('zoomIn'), zout = document.getElementById('zoomOut'), zreset = document.getElementById('zoomReset');
+  if (zin) zin.addEventListener('click', function(){ zoomScale = Math.min(zoomScale + 0.1, 1.6); applyZoom(); });
+  if (zout) zout.addEventListener('click', function(){ zoomScale = Math.max(zoomScale - 0.1, 0.7); applyZoom(); });
+  if (zreset) zreset.addEventListener('click', function(){ zoomScale = 1; applyZoom(); });
+})();
+</script>
+</body>
+</html>
