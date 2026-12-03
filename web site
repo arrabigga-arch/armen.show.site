@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <script type="module">import { injectIntoGlobalHook } from "/@react-refresh";
+injectIntoGlobalHook(window);
+window.$RefreshReg$ = () => {};
+window.$RefreshSig$ = () => (type) => type;</script>
+
+    <script type="module" src="/@vite/client"></script>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#1A0F0A" />
+    <meta
+      name="description"
+      content="Армен Геворгян — ведущий свадеб, корпоративов, дней рождения и клубных вечеринок в Москве и области. Веду живые события, о которых говорят ещё долго."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:title" content="Армен Геворгян — ведущий мероприятий" />
+    <meta
+      property="og:description"
+      content="Свадьбы, корпоративы, дни рождения, клубные вечеринки. На каждый выход — свой образ и своя программа."
+    />
+    <meta property="og:image" content="/photos-optimized/photo86.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231A0F0A'/%3E%3Ctext x='50' y='68' text-anchor='middle' font-family='Georgia,serif' font-size='46' fill='%23D4AF37'%3E%D0%90%D0%93%3C/text%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <title>Армен Геворгян — ведущий мероприятий · Москва и область</title>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Армен Геворгян",
+        "jobTitle": "Ведущий мероприятий",
+        "description": "Ведущий свадеб, корпоративов, дней рождения и клубных вечеринок в Москве и области.",
+        "telephone": "+79851054829",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Москва",
+          "addressRegion": "Московская область",
+          "addressCountry": "RU"
+        },
+        "sameAs": [
+          "https://t.me/ARRABIGGA_show",
+          "https://instagram.com/ARRABIGGA",
+          "https://wa.me/79851054829"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx?t=1795979313979"></script>
+  </body>
+</html>
